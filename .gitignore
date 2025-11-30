@@ -1,0 +1,15 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Node/Strapi
+node_modules/
+build/
+.env
+
+# Editor/OS
+.vscode/
+*.swp
+.DS_Store

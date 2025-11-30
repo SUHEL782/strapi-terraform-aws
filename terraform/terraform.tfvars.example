@@ -1,0 +1,6 @@
+# terraform.tfvars.example
+
+aws_region = "us-east-1"
+env        = "dev"
+
+# Add your values in terraform.tfvars for real deployments
